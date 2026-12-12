@@ -68,58 +68,6 @@
     </td>
   </tr>
 </table>
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 MultiSense-AD</h3>
-      <hr>
-      <p>Two-Tier Multimodal Deep Learning Framework for Early Alzheimer's Screening.</p>
-      <ul>
-        <li>Integrates MRI, speech, and handwriting data.</li>
-        <li>Uses specialized deep learning models for each modality.</li>
-        <li>Combines features using attention-based fusion.</li>
-      </ul>
-      <b>Tech:</b> Python · Deep Learning · Medical AI
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ PRAJNA</h3>
-      <hr>
-      <p>Faculty Performance Management Platform.</p>
-      <ul>
-        <li>Automates faculty performance evaluation.</li>
-        <li>Implements composite scoring and tier assignment.</li>
-        <li>Uses event-driven backend architecture.</li>
-      </ul>
-      <b>Tech:</b> Node.js · TypeScript · AWS
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 Healthcare AI Assistant</h3>
-      <hr>
-      <p>AI-Driven Healthcare Assistance with Multilingual Medical Communication.</p>
-      <ul>
-        <li>Extracts medical information using OCR.</li>
-        <li>Simplifies and translates medical text.</li>
-        <li>Provides an interactive healthcare interface.</li>
-      </ul>
-      <b>Tech:</b> React · FastAPI · OCR · Medical NLP
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 Loan Document Processing Agent</h3>
-      <hr>
-      <p>AI-Powered Multi-Agent System for Loan Document Processing.</p>
-      <ul>
-        <li>Automates document classification and extraction.</li>
-        <li>Performs cross-document verification.</li>
-        <li>Generates risk analysis and final reports.</li>
-      </ul>
-      <b>Tech:</b> Python · FastAPI · Multi-Agent AI · LLMs
-    </td>
-  </tr>
-</table>
 
 ## 💼 Internship & Certifications
 

@@ -9,54 +9,58 @@
 - 🌱 Continuously exploring new technologies and improving my development skills.
 
 ## 🚀 Featured Projects
-## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 MultiSense-AD</h3>
+      <hr>
       <p>Two-Tier Multimodal Deep Learning Framework for Early Alzheimer's Screening.</p>
       <ul>
         <li>Integrates MRI, speech, and handwriting data.</li>
-        <li>Uses modality-specific deep learning models.</li>
-        <li>Attention-based multimodal fusion.</li>
+        <li>Uses specialized deep learning models for each modality.</li>
+        <li>Combines features using attention-based fusion.</li>
       </ul>
-      <p><b>Focus:</b> Deep Learning · Medical AI · Multimodal AI</p>
+      <b>Tech:</b> Python · Deep Learning · Medical AI
     </td>
     <td width="50%" valign="top">
       <h3>🏛️ PRAJNA</h3>
+      <hr>
       <p>Faculty Performance Management Platform.</p>
       <ul>
-        <li>Automated faculty performance evaluation.</li>
-        <li>Composite scoring and tier assignment.</li>
-        <li>Event-driven backend architecture.</li>
+        <li>Automates faculty performance evaluation.</li>
+        <li>Implements composite scoring and tier assignment.</li>
+        <li>Uses event-driven backend architecture.</li>
       </ul>
-      <p><b>Focus:</b> Node.js · TypeScript · AWS · Backend Engineering</p>
+      <b>Tech:</b> Node.js · TypeScript · AWS
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🏥 Healthcare AI Assistant</h3>
-      <p>AI-Driven Healthcare Assistance Platform with Multilingual Medical Communication.</p>
+      <hr>
+      <p>AI-Driven Healthcare Assistance with Multilingual Medical Communication.</p>
       <ul>
-        <li>OCR-based medical document extraction.</li>
-        <li>Medical text simplification and translation.</li>
-        <li>Interactive healthcare assistance interface.</li>
+        <li>Extracts medical information using OCR.</li>
+        <li>Simplifies and translates medical text.</li>
+        <li>Provides an interactive healthcare interface.</li>
       </ul>
-      <p><b>Focus:</b> React · FastAPI · OCR · Medical NLP</p>
+      <b>Tech:</b> React · FastAPI · OCR · Medical NLP
     </td>
     <td width="50%" valign="top">
       <h3>📄 Loan Document Processing Agent</h3>
-      <p>AI-Powered Multi-Agent System for Automated Loan Document Processing.</p>
+      <hr>
+      <p>AI-Powered Multi-Agent System for Loan Document Processing.</p>
       <ul>
-        <li>Automated document classification and extraction.</li>
-        <li>Cross-document verification and validation.</li>
-        <li>Risk analysis and report generation.</li>
+        <li>Automates document classification and extraction.</li>
+        <li>Performs cross-document verification.</li>
+        <li>Generates risk analysis and final reports.</li>
       </ul>
-      <p><b>Focus:</b> Python · FastAPI · Multi-Agent AI · LLMs</p>
+      <b>Tech:</b> Python · FastAPI · Multi-Agent AI · LLMs
     </td>
   </tr>
 </table>
+
 ## 💼 Internship & Certifications
 
 - 🏢 **Infosys Springboard Virtual Internship 7.0** – Successfully completed.

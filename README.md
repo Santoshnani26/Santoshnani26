@@ -8,13 +8,6 @@
 - 🚀 Interested in building innovative applications and solving real-world problems.
 - 🌱 Continuously exploring new technologies and improving my development skills.
 
-## 🎓 Education
-
-- **Degree:** B.Tech – Computer Science and Engineering
-- **University:** GITAM University
-- **Graduation Year:** 2027
-- **CGPA:** 7.61
-
 ## 🚀 Featured Projects
 
 - 🧠 **MultiSense-AD:** A two-tier multimodal deep learning framework for early Alzheimer's screening using MRI, speech, and handwriting data.

@@ -13,6 +13,66 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <div align="center">
+        <h3>🧠 MultiSense-AD</h3>
+        <img src="https://img.shields.io/badge/Deep_Learning-Medical_AI-blue?style=for-the-badge">
+      </div>
+      <hr>
+      <p>Two-Tier Multimodal Deep Learning Framework for Early Alzheimer's Screening.</p>
+      <ul>
+        <li>Integrates MRI, speech, and handwriting.</li>
+        <li>Uses specialized deep learning models.</li>
+        <li>Attention-based multimodal fusion.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🏛️ PRAJNA</h3>
+        <img src="https://img.shields.io/badge/Backend-AWS-orange?style=for-the-badge">
+      </div>
+      <hr>
+      <p>Faculty Performance Management Platform.</p>
+      <ul>
+        <li>Automated faculty performance evaluation.</li>
+        <li>Composite scoring and tier assignment.</li>
+        <li>Event-driven backend architecture.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🏥 Healthcare AI Assistant</h3>
+        <img src="https://img.shields.io/badge/Healthcare-AI-green?style=for-the-badge">
+      </div>
+      <hr>
+      <p>AI-Driven Healthcare Assistance with Multilingual Medical Communication.</p>
+      <ul>
+        <li>OCR-based medical document extraction.</li>
+        <li>Medical text simplification and translation.</li>
+        <li>Interactive healthcare interface.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>📄 Loan Document Processing Agent</h3>
+        <img src="https://img.shields.io/badge/Multi--Agent-AI-purple?style=for-the-badge">
+      </div>
+      <hr>
+      <p>AI-Powered Multi-Agent System for Loan Document Processing.</p>
+      <ul>
+        <li>Document classification and extraction.</li>
+        <li>Cross-document verification.</li>
+        <li>Risk analysis and report generation.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🧠 MultiSense-AD</h3>
       <hr>
       <p>Two-Tier Multimodal Deep Learning Framework for Early Alzheimer's Screening.</p>

@@ -109,4 +109,4 @@
 
 <p align="center"><sub>Santosh Reddy</sub></p>
 
-<p align="center"><sub>Santosh Reddy · <a>Data Science </a> <a>  ~ Stay curious ~</a>
+<p align="center"><sub><a>Data Science </a> <a>  ~ Stay curious ~</a>

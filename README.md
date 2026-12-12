@@ -52,6 +52,6 @@
   <!---->
 </div>
 
-<p align="center"><sub>santoshnani</sub></p>
+<p align="center"><sub>Santosh Reddy</sub></p>
 
-<p align="center"><sub>Santosh Reddy · <a>Data Science</a> template by <a>Stay curious</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=santoshnani26">GitSkins</a></sub></p>
+<p align="center"><sub>Santosh Reddy · <a>Data Science </a> <a>  ~ Stay curious ~</a>

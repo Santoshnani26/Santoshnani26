@@ -25,6 +25,7 @@
 ## 💼 Internship & Certifications
 
 - 🏢 **Infosys Springboard Virtual Internship 7.0** – Successfully completed.
+- 🚀 Smart India Hackathon (SIH) 2025 — Participant, developer of AI-powered applications
 - ☁️ **AWS & TypeScript Masterclass** – CDK, Serverless, and React.
 - 🔍 Currently exploring Artificial Intelligence, Machine Learning, Full Stack Development, and Cloud Computing.</em></em>
 

@@ -11,15 +11,6 @@
   <img src="https://streak-stats.demolab.com/?user=santoshnani26&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santoshnani26's GitHub Streak"  />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=santoshnani26&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=santoshnani26&theme=github-dark&mode=dark" alt="santoshnani's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=santoshnani26&theme=github-dark&mode=dark" alt="santoshnani26's Activity Graph" />
-</p>
 
 ## 🛠️ Languages & Tools
 

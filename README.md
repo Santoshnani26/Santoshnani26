@@ -1,7 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Santosh Reddy</h1>
 
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="https://media.licdn.com/dms/image/v2/D4D16AQGRLc1r01NUcw/profile-displaybackgroundimage-shrink_350_1400/B4DaHAOEMAI4AU-/0/1794226275710?e=1798675200&v=beta&t=QeBxJjYSgR0o5wak5f3edjC-kLl0GmXrEBORKq0Sp18" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - <em><em> 🎓 B.Tech Computer Science and Engineering student at GITAM University.

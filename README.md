@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>- 🎓 B.Tech Computer Science and Engineering student at GITAM University.
+- <em><em> 🎓 B.Tech Computer Science and Engineering student at GITAM University.
 - 💡 Passionate about Software Development, Artificial Intelligence, Machine Learning, and UI/UX Design.
 - 🚀 Interested in building innovative applications and solving real-world problems.
 - 🌱 Continuously exploring new technologies and improving my development skills.

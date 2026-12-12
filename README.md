@@ -3,7 +3,30 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>- 🎓 B.Tech Computer Science and Engineering student at GITAM University.
+- 💡 Passionate about Software Development, Artificial Intelligence, Machine Learning, and UI/UX Design.
+- 🚀 Interested in building innovative applications and solving real-world problems.
+- 🌱 Continuously exploring new technologies and improving my development skills.
+
+## 🎓 Education
+
+- **Degree:** B.Tech – Computer Science and Engineering
+- **University:** GITAM University
+- **Graduation Year:** 2027
+- **CGPA:** 7.61
+
+## 🚀 Featured Projects
+
+- 🧠 **MultiSense-AD:** A two-tier multimodal deep learning framework for early Alzheimer's screening using MRI, speech, and handwriting data.
+- 🏛️ **PRAJNA:** Faculty Performance Management Platform designed to evaluate faculty performance through an automated scoring system.
+- 🏥 **Healthcare AI Assistant:** An AI-powered healthcare assistance platform providing multilingual medical communication and healthcare support.
+- 📄 **Loan Document Processing Agent:** An AI-based multi-agent system for automated loan document classification, extraction, validation, and risk analysis.
+
+## 💼 Internship & Certifications
+
+- 🏢 **Infosys Springboard Virtual Internship 7.0** – Successfully completed.
+- ☁️ **AWS & TypeScript Masterclass** – CDK, Serverless, and React.
+- 🔍 Currently exploring Artificial Intelligence, Machine Learning, Full Stack Development, and Cloud Computing.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">

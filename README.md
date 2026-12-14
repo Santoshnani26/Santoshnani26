@@ -75,12 +75,11 @@
 - ☁️ **AWS & TypeScript Masterclass** – CDK, Serverless, and React.
 - 🔍 Currently exploring Artificial Intelligence, Machine Learning, Full Stack Development, and Cloud Computing.</em></em>
 
-## 📊 GitHub Stats & Trophies
+<!-- ## 📊 GitHub Stats & Trophies -->
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=santoshnani26"><img src="https://www.gitskins.com/api/section/stats?username=santoshnani26&theme=github-dark&mode=dark" alt="santoshnani26's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=santoshnani26&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santoshnani26's GitHub Streak"  />
-</p>
-
+  <!-- <img src="https://streak-stats.demolab.com/?user=santoshnani26&theme=nightowl&hide_border=true&cache_seconds=86400" alt="santoshnani26's GitHub Streak"  />
+</p> -->
 
 ## 🛠️ Languages & Tools
 

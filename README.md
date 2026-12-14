@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Santosh Reddy</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Santosh Reddy</h1> 
 
 
 <img src="https://media.licdn.com/dms/image/v2/D4D16AQGRLc1r01NUcw/profile-displaybackgroundimage-shrink_350_1400/B4DaHAOEMAI4AU-/0/1794226275710?e=1798675200&v=beta&t=QeBxJjYSgR0o5wak5f3edjC-kLl0GmXrEBORKq0Sp18" alt="Banner" width="100%" />
